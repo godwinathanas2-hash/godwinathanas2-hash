@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Godwin Athanas 👋
 
-<!--
-**godwinathanas2-hash/godwinathanas2-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer | Technology Enthusiast | Builder
 
-Here are some ideas to get you started:
+I'm passionate about software development, emerging technologies, and building innovative solutions that solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently building INFERYX — a Serverless GPU Inference Platform.
+
+🛠️ Technologies & Skills
+
+- Programming: Python
+- Frontend: HTML, CSS, JavaScript, React (learning)
+- Backend: FastAPI, REST APIs
+- Databases: PostgreSQL
+- Tools: Git, GitHub, VS Code
+- Infrastructure: Docker, Cloud Computing, GPU Computing (learning)
+
+🚀 Featured Project
+
+INFERYX — Serverless GPU Inference Platform
+
+Developing a platform designed to make AI model inference accessible through scalable cloud GPU infrastructure.
+
+🎯 Current Interests
+
+- Full-Stack Development
+- Backend Engineering
+- Artificial Intelligence
+- Cloud Computing
+- GPU Infrastructure
+
+🤝 Let's Connect
+
+Always interested in technology, learning, collaboration, and building great things.
