@@ -44,3 +44,9 @@ Always interested in technology, learning, collaboration, and building great thi
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=godwinathanas2-hash&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=godwinathanas2-hash&layout=compact&theme=tokyonight)
